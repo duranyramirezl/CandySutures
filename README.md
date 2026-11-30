@@ -351,9 +351,16 @@ Competenties op papier
   Metafoor: Corset
   ![ corset metafoor spanning  ](./readme-images/metafoor_sprint1.png)
   
-  
 
-  
+  # Sprint 2
+
+  ## Week 1 
+
+  ### Maandag 
+
+  Cookies!!! Eng!!
+
+   ![Cookie oefening ](./readme-images/welingelichte_cookies.jpg)
   
 
 
