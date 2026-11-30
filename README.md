@@ -361,7 +361,26 @@ Competenties op papier
   Cookies!!! Eng!!
 
    ![Cookie oefening ](./readme-images/welingelichte_cookies.jpg)
+
+
+  #### Eerste form
+
+  Wat ik heb bereikt met styling en video hulpmiddel: https://youtu.be/nuDpLN2dazU?si=dr5-r2dJFknJar6E
   
+  Wat ik heb:
+     ![eerste form](./readme-images/guestbook_1.png)
 
+  Wat ik wil bereieken: 
+    ![Form in Figma ](./readme-images/figma_guestbook.png)
+  
+ #### Checkout vragen: 
+  
+  Wat zijn HTML landmark role elements?
+  Het zijn elementen in html om voor gebruikers de we makkelijker en sneller te vinden, dit kan je met aria labels doen.
 
+  Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+  Verschillende grotes voor headings (H1 - H6), ze zijn belangelijk voor meerdere redenne, bijvoorbeeld voor visuele hierarchie mar ook voor toegangkelijkheid redenen.
+
+  Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+  Ik kijk er heel anders naar nu, ik wist niet dat bijna elke website deelt jou gegevens met zo veel andere bedrijven. dat is super eng, en ook zelfs dat de meest opvallende CTA het "Akkord gaan met alles" knop is..
 
