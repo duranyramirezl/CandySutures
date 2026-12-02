@@ -335,6 +335,9 @@ Ik  heb helaas niks super crazy cool gedaan met mijn svgs, ik heb gewoon twee af
 
  ![Light en dark mode schermafbeeldingen van pagina](./readme-images/lightanddarkmodescreenshot.jpg)
 
+<img src="./readme-images/floating_head.gif" alt="GIF VAN MIJN HOOFD" width="100" height="100" />
+
+
  ## W3: Vrijdag 
 
 Competenties op papier
