@@ -387,3 +387,39 @@ Competenties op papier
   Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
   Ik kijk er heel anders naar nu, ik wist niet dat bijna elke website deelt jou gegevens met zo veel andere bedrijven. dat is super eng, en ook zelfs dat de meest opvallende CTA het "Akkord gaan met alles" knop is..
 
+### Misc Werk 
+
+Ik heb de desktop layout ontworpen op figma 
+
+ ![Desktop layout ](./readme-images/new_layout_desktop.png)
+
+ Voor de nieuwe layout heb ik gebruik gemaakt van display grid 
+ ![Screenshot van code: display grid](./readme-images/displaygrid.png)
+
+ Hier is wat ik uiteindelijk heb bereikt
+ ![Screenshot van code: display grid](./readme-images/screenshotwebsitegrid.png)
+ 
+ 
+
+## Week 2 
+
+### Maandag: Afwezig 
+
+Ik heb wel het donderdag practicum info doorgelezen en heb gebruik gemaakt van een aria label in mijn nav bar en ook een skip link gemaakt en verstopt.
+
+ ![Screenshot van code: Aria label en skip link](./readme-images/arialabelscreenshot.png)
+
+
+### Woensdag 
+
+Ik heb vandaag een img geplaatst in de header van mijn main, het is een tekening van mijn personage "Candy". ik heb ook de afspeel knop weg gehaald van de muziek section omdat ik vind het te ingewikkeld om die echt te laten werken dus om het simpler te houden heb ik een iframe geplaatst.
+
+ ![Screenshot van nieuwe opmaak](./readme-images/screenshotmetpersonage.png)
+
+
+#### Checkout 
+CHECK Update je learning log met wat je gedaan hebt
+
+ 
+
+
