@@ -410,7 +410,7 @@ Ik heb wel het donderdag practicum info doorgelezen en heb gebruik gemaakt van e
  ![Screenshot van code: Aria label en skip link](./readme-images/arialabelscreenshot.png)
 
 
-### 2 W2:Woensdag 
+### S2 W2:Woensdag 
 
 Ik heb vandaag een img geplaatst in de header van mijn main, het is een tekening van mijn personage "Candy". ik heb ook de afspeel knop weg gehaald van de muziek section omdat ik vind het te ingewikkeld om die echt te laten werken dus om het simpler te houden heb ik een iframe geplaatst.
 
@@ -419,6 +419,34 @@ Ik heb vandaag een img geplaatst in de header van mijn main, het is een tekening
 
 #### Checkout 
 CHECK Update je learning log met wat je gedaan hebt
+
+### S2 W2: Vrijdag 
+
+Retrospect opdrachten en feedback moment gehad.
+
+Feedback aantekeningen: 
+- Read me herstructureren
+- Nieuwe media queries gebruiken voor tussen scherm maten
+- Logo code simpler maken
+- Guestbook een OL maken en keyboard friendly maken
+- Skip link CSS fixen
+- Veel grapjes stoppen! Meer energie!(en reduced motion toevoegen)
+
+Competenties op papier
+  ![Competenties sprint 2 ](./readme-images/competentiesoppapier_sprint2.jpg)
+
+
+  ### Retrospect 1 teken opdrachten
+  
+  ![ Opwarmen met tekenen ](./readme-images/opwarming2.jpg)
+  ![ Spanning grafiek ](./readme-images/grafiek_sprint_2.jpg)
+
+  Metafoor: Wake up slacker! 
+  tussen deze twee weken heb ik heel wenig gedaan, maar nu ben ik meer actief en gemotiveerd.
+  ![ Slapen in les metafoor spanning  ](./readme-images/metafoor_sprint2.png)
+  
+
+
 
  
 
