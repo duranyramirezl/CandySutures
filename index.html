@@ -1,25 +1,33 @@
 <!doctype html>
-<html lang="nl">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="Lucius Durany Ramirez" />
-    <meta name="color-scheme" content="light" />
+    <meta name="color-scheme" content="light dark" />
 
     <link rel="icon" href="/images/favicon.ico" />
     <link rel="stylesheet" href="./css/normal.css" />
 
     <title>Candy Sutures</title>
-
     <script src="./scripts/main.js" defer></script>
   </head>
 
   <body>
+    <!-- Navigation bar -->
     <header>
-      <img src="images/candysutureslogo_mobile.svg" alt="Candy Sutures logo" />
-      <button type="button" id="menu-button" aria-label="Open menu">
-        <!-- For screenreaders -->
-        <!-- Chatgpt prompt: How to switch out icons (two img) when light and dark mode-->
+      <a href="index.html" aria-label="Candy Sutures home">
+        <img src="images/candysutureslogo.svg" alt="Candy Sutures" />
+        <img src="images/candysutureslogo_mobile.svg" alt="Candy Sutures" />
+      </a>
+
+      <button
+        type="button"
+        id="menu-button"
+        aria-label="Open menu"
+        aria-controls="main-navigation"
+      >
+        <!-- chatgpt prompt: How do i make a different svg show up in dark mode? -->
         <picture>
           <source
             srcset="images/hamburger_menu_dark.svg"
@@ -29,109 +37,161 @@
         </picture>
       </button>
 
-      <nav id="main-navigation" hidden>
-        <!-- using ID cause i have to use JS for this to open and unhide -->
+      <a href="#main">Skip to main content</a>
+
+      <nav id="main-navigation" aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="art.html">Art</a></li>
           <li><a href="music.html">Music</a></li>
+          <li><a href="blog.html">Blog</a></li>
           <li><a href="about.html">About</a></li>
         </ul>
       </nav>
     </header>
 
     <main>
-      <section>
-        <div class="header_one">
-          <!-- I had no idea what else to do here other than a div -->
-          <h1>Welcome to Candy Sutures</h1>
+      <header class="intro">
+        <h1>Hi! I'm Candy Sutures</h1>
+        <p>This is a site for my art, music and blogs.</p>
+        <img
+          src="images/candy_sitting.PNG"
+          alt="Character named Candy sitting down on corner of screen"
+        />
+      </header>
+
+      <!-- Dashboard -->
+
+      <div class="dashboard">
+        <!-- Art: nth of type 1 -->
+        <section>
+          <h2>Latest Art Piece</h2>
+          <h3>Candy Zombie</h3>
+
+          <time datetime="2026-11-20">20 November 2026</time>
+
           <img
-            src="images/floating_head.gif"
-            alt="animation of the website owner's head"
+            src="images/zombiedrawing.JPEG"
+            alt="Colourful drawing of a cute zombie with pale green skin and pink hair"
           />
-        </div>
-        <p>Hi, I'm Kandy! This is an archive of my drawings and thoughts.</p>
 
-        <h2>Latest Piece</h2>
-        <h3>Candy Zombie</h3>
+          <p>Hello, I haven't drawn in a while. Sorry!</p>
+          <a href="art.html">See more art <span aria-hidden="true">→</span></a>
+        </section>
 
-        <time datetime="2026-11-20">20-11-2026</time>
+        <!-- Mood: nth of type 2 -->
 
-        <img
-          src="images/zombiedrawing.JPEG"
-          alt="Brightly coloured drawing of a cute zombie"
-        />
+        <section>
+          <h2>Current Mood</h2>
 
-        <p>
-          Quick render I made on Procreate of this OC. It's been a minute since
-          I've really drawn, to be honest.
-        </p>
+          <blockquote>“I love my boyfriend Ivan and my friends!”</blockquote>
 
-        <a href="art.html" class="candy-button">
-          <img src="images/candybutton_blue.svg" alt="button" />
-          <span>See more art</span>
-        </a>
-      </section>
+          <img src="images/floating_head.gif" alt="Emotion Pixel art avatar" />
+        </section>
+        <!-- Music: nth of type 3 -->
+        <section>
+          <h2>Latest Listen</h2>
 
-      <section>
-        <h2>Latest listen</h2>
-        <h3><em>Clear Hearts Grey Flowers</em> by Jack Off Jill</h3>
+          <iframe
+            src="https://www.youtube.com/embed/MRdPoO-5s38"
+            title="Jack Off Jill - Afraid of Dying"
+            loading="lazy"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
 
-        <img
-          src="images/jackoff_jill_albumcover.jpg"
-          alt="Album cover of Clear Hearts Grey Flowers by Jack Off Jill"
-        />
-        <p>_________________________________________</p>
-        <!-- Don't kill me pls i have no idea how to make a music progress bar -->
-        <button type="button" id="play-button">
-          <picture>
-            <source
-              srcset="images/playbutton_white.svg"
-              media="(prefers-color-scheme: dark)"
+          <p>Song: <strong>Afraid of Dying</strong></p>
+          <p>Artist: Jack Off Jill</p>
+          <p>Album: Clear Hearts Grey Flowers</p>
+          <p>Year: 2002</p>
+          <a href="music.html"> See more music <span>→</span> </a>
+        </section>
+
+        <!-- Guestbook: nth of type 4 -->
+
+        <section>
+          <h2>Guest Book</h2>
+
+          <div
+            class="guestbook-entries"
+            role="region"
+            aria-label="Recent guestbook messages"
+            tabindex="0"
+          >
+            <article>
+              <p>Vixxie - 20 November 2026</p>
+              <blockquote>
+                “Hiiii! You are super cool lets be friends x)”
+              </blockquote>
+            </article>
+
+            <article>
+              <p>Ronnie - 20 November 2026</p>
+              <blockquote>
+                “Hiiii! You are super cool lets be friends x)”
+              </blockquote>
+            </article>
+
+            <article>
+              <p>Kels - 20 November 2026</p>
+              <blockquote>
+                “Hiiii! You are super cool lets be friends x)”
+              </blockquote>
+            </article>
+
+            <article>
+              <p>Oracle - 20 November 2026</p>
+              <blockquote>
+                “Hiiii! You are super cool lets be friends x)”
+              </blockquote>
+            </article>
+          </div>
+
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input
+              type="hidden"
+              name="access_key"
+              value="YOUR_WEB3FORMS_ACCESS_KEY"
             />
-            <img src="images/playbutton_black.svg" alt="" />
-          </picture>
-        </button>
 
-        <a href="music.html" class="candy-button">
-          <img src="images/candybutton_blue.svg" alt="candy button" />
-          <span>See more music</span>
-        </a>
-      </section>
+            <label for="name">Your name/nickname *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="What should I call you?"
+              maxlength="40"
+              autocomplete="nickname"
+              required
+            />
 
-      <section>
-        <h2>Latest blog post</h2>
-        <h3>China trip 2026</h3>
+            <label for="message">Leave me a message! *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              maxlength="500"
+              placeholder="Say hi, tell me about yourself, or leave a little note!"
+              required
+            ></textarea>
 
-        <time datetime="2026-09-03">03-09-2026</time>
-
-        <img
-          src="images/collage_china.JPEG"
-          alt="Collage of photographs from our 2026 trip to China"
-        />
-
-        <p>
-          Image dump of our holiday in China this year. I am so grateful for
-          going on this trip with the person I love the most and discovering so
-          much.
-        </p>
-
-        <a href="blog.html" class="candy-button">
-          <img src="images/candybutton_blue.svg" alt="candy button" />
-          <span>See more blogs</span>
-        </a>
-      </section>
+            <button type="submit">Post message</button>
+          </form>
+        </section>
+      </div>
     </main>
 
     <footer>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="art.html">Art</a></li>
-          <li><a href="music.html">Music</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-      </nav>
+      <p>Candy Sutures · All rights reserved</p>
     </footer>
   </body>
 </html>

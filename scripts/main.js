@@ -123,3 +123,45 @@ menuButton.addEventListener("click", function () {
   navigation.hidden =
     !navigation.hidden; /* Exclamation mark reverses the former value*/
 });
+
+/* Guest book (NOT BY ME MADE WITH AI)
+
+const form = document.getElementById("form");
+
+if (form) {
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const status = document.getElementById("form-status");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+    const originalText = submitBtn.textContent;
+
+    submitBtn.textContent = "Sending...";
+    submitBtn.disabled = true;
+    status.textContent = "";
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: formData,
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success) {
+        status.textContent = "Thank you for signing my guestbook! <3";
+        form.reset();
+      } else {
+        status.textContent = "Oops! Something went wrong. Please try again.";
+      }
+    } catch (error) {
+      status.textContent =
+        "Couldn't send your message. Please try again later.";
+    }
+
+    submitBtn.textContent = originalText;
+    submitBtn.disabled = false;
+  });
+} */
