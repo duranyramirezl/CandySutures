@@ -443,7 +443,7 @@ Competenties op papier
 
   Metafoor: Wake up slacker! 
   tussen deze twee weken heb ik heel wenig gedaan, maar nu ben ik meer actief en gemotiveerd.
-  ![ Slapen in les metafoor spanning  ](./readme-images/metafoor_sprint2.png)
+  ![ Slapen in les metafoor spanning  ](./readme-images/metafoor_sprint2.jpg)
   
 
 
