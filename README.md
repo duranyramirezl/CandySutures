@@ -110,9 +110,9 @@ Ik heb een aantal frames getekend voor een mogelijke animatie tijdens de loading
 
 ---
 
-# Sprint 1
+# Sprint 1 week 1
 
-## Maandag — Verkenning van het onderwerp
+##  S1 W1: Maandag — Verkenning van het onderwerp
 
 ### Opdracht 1 — De meest webby website
 
@@ -168,13 +168,13 @@ Zie mijn presentatie voor een uitgebreid overzicht van mijn inspiratie en de 50 
 
 ---
 
-## Dinsdag — Light & Dark mode
+## S1 W1: Dinsdag — Light & Dark mode
 
 Ik was deze dag afwezig. Ik ben van plan om de opdracht alsnog te maken, zodat ik ook kan oefenen met het ontwerpen van een light mode en dark mode.
 
 ---
 
-## Woensdag — Visual Research
+## S1 W1: Woensdag — Visual Research
 
 ### Sfeerwoord: Sugar Rush
 
@@ -229,7 +229,7 @@ Ik wil een combinatie vinden die expressief is en bij de stijl past, maar tegeli
 
 ![Body lettertype keuze 1 & 2](./readme-images/s1fontkeuzebody1en2.jpg)
 
-## Vrijdag Mobile first: van scherm schetsen naar HTML/CSS
+## S1 W1: Vrijdag Mobile first: van scherm schetsen naar HTML/CSS
 
 ### Zijn je schetsen Webby genoeg? Beoordeel o.b.v. het invulvel.
 - Ik heb een menu, ik heb een aandachttrekkend landing page, maar niet genoeg interactieve elementen. Ook omdat ze lof schetssen zijn is het niet goed te zien dat het snoep is.
@@ -275,9 +275,9 @@ Het technische gedeelte vind ik soms nog lastig, vooral wanneer ik iets wil make
 - Hoe maak ik navigeren met keyboard mogelijk?
 
 
-# Sprint 3
+# Sprint 1 Week 2
 
-## S3: Maandag 
+##  S1 W2: Maandag 
 
 ### Biweeky Geek 
 
@@ -307,7 +307,7 @@ Vandaag veel op mijn html file gezeten, maar ook ontworpen. Ik heb ideeen gesche
 #### Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
 - Lowkey geen idee.
 
-## S3: Woensdag 
+##  S1 W2: Woensdag 
 
 ### Gestalt opdrachten.
 Wij moesten elkaar's schermschetsen verbeteren met gestaltprincipes
@@ -327,7 +327,7 @@ Vandaag veel op html en css gezeten, maar ook elementen ontworpen.
 #### Welk principe neem je mee in een laatste iteratie van je eigen Garden? 
 - Nabijheid.
 
-## W3: Donderdag (huiswerk)
+##  S1 W2: Donderdag (huiswerk)
 
 Ik heb heel veel gedaan qua css, ik heb de practicum stappen van Dark en Light mode en ging aan de slag met het variables maken voor @media (prefers-color-scheme:dark) en zo. Ik heb daarnaast ook een (heelaas niet functioneel) play button geplaatst bij de muziek sectie en een animatie gif gemaakt van mijn kop zoals in mijn oorspronkelijke lofi design. 
 
@@ -338,7 +338,7 @@ Ik  heb helaas niks super crazy cool gedaan met mijn svgs, ik heb gewoon twee af
 <img src="./readme-images/floating_head.gif" alt="GIF VAN MIJN HOOFD" width="100" height="100" />
 
 
- ## W3: Vrijdag 
+ ## S1 W2:  Vrijdag 
 
 Competenties op papier
   ![Competenties sprint 1 ](./readme-images/competentiesoppapier_sprint1.jpg)
@@ -359,7 +359,7 @@ Competenties op papier
 
   ## Week 1 
 
-  ### Maandag 
+  ### S2 W1: Maandag 
 
   Cookies!!! Eng!!
 
@@ -387,7 +387,7 @@ Competenties op papier
   Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
   Ik kijk er heel anders naar nu, ik wist niet dat bijna elke website deelt jou gegevens met zo veel andere bedrijven. dat is super eng, en ook zelfs dat de meest opvallende CTA het "Akkord gaan met alles" knop is..
 
-### Misc Werk 
+### S2 W1: Misc Werk 
 
 Ik heb de desktop layout ontworpen op figma 
 
@@ -401,16 +401,16 @@ Ik heb de desktop layout ontworpen op figma
  
  
 
-## Week 2 
+## Sprint 2: Week 2 
 
-### Maandag: Afwezig 
+### S2 W2: Maandag: Afwezig 
 
 Ik heb wel het donderdag practicum info doorgelezen en heb gebruik gemaakt van een aria label in mijn nav bar en ook een skip link gemaakt en verstopt.
 
  ![Screenshot van code: Aria label en skip link](./readme-images/arialabelscreenshot.png)
 
 
-### Woensdag 
+### 2 W2:Woensdag 
 
 Ik heb vandaag een img geplaatst in de header van mijn main, het is een tekening van mijn personage "Candy". ik heb ook de afspeel knop weg gehaald van de muziek section omdat ik vind het te ingewikkeld om die echt te laten werken dus om het simpler te houden heb ik een iframe geplaatst.
 
