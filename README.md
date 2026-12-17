@@ -7,6 +7,21 @@
 ---
 
 <details>
+<summary><strong>Sprint 3</strong></summary>
+<summary><strong>Week 1</strong></summary>
+### S3 W1: Maandag
+
+ #### Opdracht 1: Songtekst analyseren 
+
+Ik heb gekozen voor Intergalactic door Beastie Boys, hier zijn 10 verschillende schetsen expressief vormgegeven voor het schermontwerp met de songtekst.
+
+![10 schetsxen met song tekst](./readme-images/intergalactic_10schetsen.png)
+
+
+
+
+
+<details>
 <summary><strong>Sprint 2</strong></summary>
 
 <details>
