@@ -8,6 +8,8 @@
 
 <details>
 <summary><strong>Sprint 3</strong></summary>
+
+<details>
 <summary><strong>Week 1</strong></summary>
 ### S3 W1: Maandag
 
